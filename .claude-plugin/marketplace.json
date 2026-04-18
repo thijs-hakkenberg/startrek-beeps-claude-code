@@ -1,0 +1,15 @@
+{
+  "name": "startrek-beeps",
+  "owner": {
+    "name": "Thijs Hakkenberg",
+    "url": "https://github.com/thijs-hakkenberg"
+  },
+  "plugins": [
+    {
+      "name": "startrek-beeps",
+      "source": "./",
+      "description": "LCARS Star Trek computer sounds for Claude Code lifecycle events (macOS).",
+      "version": "0.1.0"
+    }
+  ]
+}

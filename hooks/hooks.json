@@ -1,0 +1,52 @@
+{
+  "SessionStart": [
+    {
+      "hooks": [
+        { "type": "command", "command": "bash ${CLAUDE_PLUGIN_ROOT}/scripts/lcars-play.sh panel_beep_13", "timeout": 2 }
+      ]
+    }
+  ],
+  "UserPromptSubmit": [
+    {
+      "hooks": [
+        { "type": "command", "command": "bash ${CLAUDE_PLUGIN_ROOT}/scripts/lcars-play.sh panel_beep_07", "timeout": 2 }
+      ]
+    }
+  ],
+  "Notification": [
+    {
+      "hooks": [
+        { "type": "command", "command": "bash ${CLAUDE_PLUGIN_ROOT}/scripts/lcars-play.sh panel_beep_13", "timeout": 2 }
+      ]
+    }
+  ],
+  "PreToolUse": [
+    {
+      "matcher": "Bash",
+      "hooks": [
+        { "type": "command", "command": "bash ${CLAUDE_PLUGIN_ROOT}/scripts/lcars-destructive.sh", "timeout": 2 }
+      ]
+    }
+  ],
+  "Stop": [
+    {
+      "hooks": [
+        { "type": "command", "command": "bash ${CLAUDE_PLUGIN_ROOT}/scripts/lcars-play.sh panel_beep_08", "timeout": 2 }
+      ]
+    }
+  ],
+  "SubagentStop": [
+    {
+      "hooks": [
+        { "type": "command", "command": "bash ${CLAUDE_PLUGIN_ROOT}/scripts/lcars-play.sh panel_beep_14", "timeout": 2 }
+      ]
+    }
+  ],
+  "PreCompact": [
+    {
+      "hooks": [
+        { "type": "command", "command": "bash ${CLAUDE_PLUGIN_ROOT}/scripts/lcars-play.sh panel_beep_03", "timeout": 2 }
+      ]
+    }
+  ]
+}

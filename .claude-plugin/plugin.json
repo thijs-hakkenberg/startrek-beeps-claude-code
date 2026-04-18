@@ -1,0 +1,13 @@
+{
+  "name": "startrek-beeps",
+  "version": "0.1.0",
+  "description": "LCARS-style Star Trek computer sounds for Claude Code lifecycle events (macOS).",
+  "author": {
+    "name": "Thijs Hakkenberg",
+    "url": "https://github.com/thijs-hakkenberg"
+  },
+  "homepage": "https://github.com/thijs-hakkenberg/startrek-beeps-claude-code",
+  "repository": "https://github.com/thijs-hakkenberg/startrek-beeps-claude-code",
+  "license": "MIT",
+  "keywords": ["star-trek", "lcars", "sounds", "hooks", "audio", "macos"]
+}
